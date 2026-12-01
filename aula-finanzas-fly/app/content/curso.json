@@ -1,0 +1,174 @@
+{
+ "modules": [
+  {
+   "n": 1,
+   "title": "Finanzas personales",
+   "summary": "Presupuesto, deudas, crédito, fondo de emergencia y plan financiero propio.",
+   "lessons": [
+    "Cómo funciona tu dinero",
+    "Ingresos, gastos y flujo de caja",
+    "Presupuesto 50/30/20 y alternativas",
+    "Deudas: bola de nieve y avalancha",
+    "Crédito y puntaje crediticio",
+    "Fondo de emergencia",
+    "Seguros y riesgos básicos",
+    "Metas financieras medibles",
+    "Hábitos y sesgos del dinero",
+    "Plan financiero personal (integrador)"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Ahorro, interés compuesto y comercio P2P",
+   "summary": "Cómo crece el capital: interés compuesto, rotación de capital y operación como comerciante P2P en plataformas como Binance o AirTM, con sus riesgos reales.",
+   "lessons": [
+    "Qué es el interés compuesto",
+    "La regla del 72",
+    "El ahorro como bola de nieve",
+    "Dónde guardar tu ahorro",
+    "Inflación: el enemigo silencioso",
+    "Comerciante P2P: cómo funciona el mercado",
+    "Plataformas P2P y rotación de capital",
+    "Riesgos del comercio P2P y cómo protegerte",
+    "Diversificar y automatizar tu ahorro",
+    "Plan de capital y ahorro compuesto (integrador)"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Inversión y gestión del riesgo",
+   "summary": "Clases de activos, diversificación, horizonte y control emocional.",
+   "lessons": [
+    "Qué es invertir y qué no es",
+    "Riesgo y rendimiento",
+    "Clases de activos",
+    "Fondos indexados y ETF",
+    "Diversificación y correlación",
+    "Horizonte temporal y objetivos",
+    "Psicología del inversionista",
+    "Costos, comisiones e impuestos al invertir",
+    "Estafas y falsas promesas de rentabilidad",
+    "Tu política de inversión (integrador)"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Ingresos digitales",
+   "summary": "Cómo crear productos digitales que resuelven un problema global.",
+   "lessons": [
+    "Economía de los productos digitales",
+    "Encontrar un problema global",
+    "Validar antes de construir",
+    "Tipos de productos digitales",
+    "Crear tu producto mínimo viable",
+    "Precio y propuesta de valor",
+    "Entrega y automatización",
+    "Atraer tráfico",
+    "Soporte, reseñas y mejora continua",
+    "Lanza tu primer producto (integrador)"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Negocio online y operaciones",
+   "summary": "Validación, ventas, cobros internacionales y operación eficiente.",
+   "lessons": [
+    "Modelo de negocio y flujo de caja",
+    "El embudo de ventas",
+    "Cobros internacionales y pasarelas de pago",
+    "Contabilidad básica de tu negocio",
+    "Separar finanzas personales y del negocio",
+    "Herramientas y automatización",
+    "Contratar y delegar",
+    "Métricas clave",
+    "Escalar sin perder calidad",
+    "Plan operativo (integrador)"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Estructuras legales",
+   "summary": "Qué es una LLC, cuándo conviene y qué obligaciones trae según tu país.",
+   "lessons": [
+    "Por qué existen las estructuras legales",
+    "Persona física y persona jurídica",
+    "Qué es una LLC",
+    "Otras sociedades comunes",
+    "Elegir jurisdicción: criterios",
+    "Obligaciones de registro y mantenimiento",
+    "Cuentas bancarias y cumplimiento (KYC)",
+    "Agente registrado, dirección y sustancia",
+    "Errores y mitos frecuentes",
+    "Cómo elegir tu estructura (integrador)"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Impuestos y planificación fiscal legal",
+   "summary": "Residencia fiscal, ingresos globales, reportes y optimización dentro de la ley.",
+   "lessons": [
+    "Principios de los impuestos",
+    "Residencia fiscal",
+    "Ingresos globales y sistemas territoriales",
+    "Impuestos sobre ingresos de negocio",
+    "IVA y ventas digitales",
+    "Convenios contra la doble imposición",
+    "Reportes de sociedades y cuentas en el extranjero",
+    "Evasión, elusión y planificación legal",
+    "Deducciones y estructura de costos",
+    "Tu calendario fiscal (integrador)"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Holdings y protección de patrimonio",
+   "summary": "Sociedades holding, separación de riesgos y sustancia económica.",
+   "lessons": [
+    "Qué es una holding",
+    "Separar riesgos entre sociedades",
+    "Holding y sociedades operativas",
+    "Flujo de dividendos y regalías",
+    "Propiedad intelectual dentro de la estructura",
+    "Sustancia económica y propósito de negocio",
+    "Gobierno corporativo y documentación",
+    "Costos y cuándo no conviene una holding",
+    "Abuso de estructuras y precios de transferencia",
+    "Diseña tu esquema (integrador)"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "De la estructura internacional a lo local",
+   "summary": "Cómo conectar tu estructura con la operación y las normas de tu país.",
+   "lessons": [
+    "Conectar estructura internacional y operación local",
+    "Establecimiento permanente",
+    "Contratos entre empresas del grupo",
+    "Repatriar utilidades legalmente",
+    "Facturación y contabilidad entre países",
+    "Cumplimiento local y licencias",
+    "Banca y pagos entre jurisdicciones",
+    "Contratar personal y contratistas",
+    "Auditorías y revisiones",
+    "Plan de implementación (integrador)"
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Patrimonio, sucesión y propiedad indirecta",
+   "summary": "Fideicomisos, sucesión y control transparente de activos.",
+   "lessons": [
+    "Qué es patrimonio y cómo se mide",
+    "Propiedad directa e indirecta",
+    "Fideicomisos y fundaciones: usos legítimos",
+    "Beneficiario final y transparencia",
+    "Seguros y protección de patrimonio",
+    "Testamento y sucesión",
+    "Planificación para herederos",
+    "Gobernanza familiar",
+    "Cumplimiento y reporte patrimonial",
+    "Tu plan patrimonial (integrador)"
+   ]
+  }
+ ]
+}

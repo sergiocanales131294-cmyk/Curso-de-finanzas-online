@@ -1,0 +1,201 @@
+{
+ "title": "Cómo funciona tu dinero",
+ "objective": "Entender el flujo del dinero, clasificar ingresos y gastos, y aplicar el principio de pagarte primero.",
+ "video_url": "",
+ "steps": [
+  {
+   "title": "Bienvenida y objetivos",
+   "say": "Bienvenido al módulo uno, Finanzas personales. En esta primera clase vamos a construir la base sobre la que se apoya todo el curso. Más adelante hablaremos de inversiones, de negocios digitales, de sociedades y de impuestos, pero nada de eso funciona si no entiendes cómo se mueve tu dinero todos los días. Mucha gente quiere saltar directamente a invertir o a montar una empresa, y fracasa porque su flujo personal es un desorden. Aquí lo vamos a ordenar. Durante los próximos quince minutos aprenderás a ver tu dinero como un flujo, a clasificar tus ingresos y tus gastos, a detectar fugas que casi nadie nota, a usar una regla simple de reparto y, sobre todo, a aplicar el principio más importante de las finanzas personales: pagarte a ti primero. Al final tendrás un ejercicio práctico para hacer esta misma semana, y luego un examen. Necesitas ochenta por ciento para avanzar a la siguiente clase. Si no lo logras, no pasa nada: repites la clase y vuelves a intentarlo con preguntas nuevas.",
+   "board": "<div class='big'>Clase 1</div><div>Cómo funciona tu dinero</div><div class='coins'><span>Flujo</span><span>Gastos</span><span>Reparto</span><span>Págate primero</span></div>"
+  },
+  {
+   "title": "El tanque de agua",
+   "say": "Empecemos con una imagen. Piensa en tu dinero como el agua de un tanque. Por un tubo entra agua, que son tus ingresos. Por otros tubos sale agua, que son tus gastos. Lo que se queda dentro del tanque es tu ahorro. Si entra más de lo que sale, el nivel sube y tienes reservas. Si entra lo mismo que sale, el nivel no cambia y vives al límite, sin colchón ante cualquier imprevisto. Y si sale más de lo que entra, el tanque se vacía y, cuando se acaba, empiezas a pedir agua prestada, es decir, a endeudarte. Esta imagen es poderosa porque te muestra que solo hay tres palancas: aumentar lo que entra, reducir lo que sale, o hacer ambas cosas. Muchas personas se obsesionan con una sola, normalmente con recortar gastos, y olvidan que existen las otras. También te muestra algo importante: el tamaño del tanque, es decir, tu patrimonio, no depende de cuánto ganas en un mes, sino de cuánto se queda dentro, mes tras mes, durante años.",
+   "board": "<div class='big'>El tanque de agua</div><div class='coins'><span>Entra = ingresos</span><span>Sale = gastos</span><span>Se queda = ahorro</span></div>"
+  },
+  {
+   "title": "Ingresos menos gastos",
+   "say": "Ahora pongamos la imagen en una ecuación. Ingresos menos gastos es igual a ahorro. Hay tres escenarios posibles. En el primero, el resultado es positivo: por ejemplo, ganas mil y gastas ochocientos, y te quedan doscientos. Estás construyendo margen. En el segundo, el resultado es cero: ganas mil y gastas mil. No hay progreso, y cualquier emergencia te obliga a endeudarte. En el tercero, el resultado es negativo: ganas mil y gastas mil cien. Los cien de diferencia salen de una tarjeta, de un préstamo o de tus reservas, y eso significa que tu futuro está pagando tu presente. Lo más importante aquí es que esta ecuación no se trata del tamaño de tu sueldo. Una persona que gana tres mil y gasta tres mil quinientos está peor que otra que gana mil y gasta ochocientos. Los ingresos altos no eliminan los problemas de dinero, solo los hacen más caros. Lo que determina tu situación es la distancia entre lo que entra y lo que sale.",
+   "board": "<div class='big'>Ingresos − Gastos = Ahorro</div><div class='coins'><span>1000 − 800 = +200</span><span>1000 − 1000 = 0</span><span>1000 − 1100 = −100</span></div>"
+  },
+  {
+   "title": "Tipos de ingreso",
+   "say": "Veamos primero el lado de los ingresos, porque no todos son iguales. Existen los ingresos activos, que recibes a cambio de tu tiempo, como un salario o un servicio que prestas. Existen los ingresos de negocio, que vienen de vender productos o servicios a través de un sistema, y que pueden crecer más allá de tus horas de trabajo. Y existen los ingresos de capital, que provienen de lo que ya has acumulado, como intereses, dividendos o alquileres. Al empezar, casi todos dependemos de ingresos activos, y eso está bien. El objetivo a largo plazo es que con el tiempo una parte creciente de tus ingresos no dependa de que estés trabajando hora por hora. Otro punto clave es la estabilidad. Un sueldo fijo llega siempre igual, mientras que los ingresos de un freelancer o de un negocio varían de un mes a otro. Si tus ingresos son variables, tu presupuesto debe construirse con el mes más bajo típico, no con el mejor, y los meses buenos deben ir a reservas.",
+   "board": "<div class='big'>Tipos de ingreso</div><div class='coins'><span>Activo: tu tiempo</span><span>Negocio: un sistema</span><span>Capital: tu dinero trabaja</span></div>"
+  },
+  {
+   "title": "Gastos fijos, variables y discrecionales",
+   "say": "Pasemos a los gastos, que se clasifican en tres grupos. Los gastos fijos se repiten con el mismo monto cada mes: el alquiler, la cuota de un préstamo, el internet. Los gastos variables cambian pero son necesarios: la comida, el transporte, la electricidad. Y los gastos discrecionales son los que decides tú, que podrías eliminar sin que tu vida corra peligro: salidas, ropa, suscripciones de entretenimiento, compras impulsivas. Esta clasificación importa porque cada grupo se maneja distinto. Los fijos se pueden renegociar o reducir, pero cambiarlos cuesta esfuerzo, como mudarte o cambiar de plan, y cuando lo logras el ahorro dura mucho tiempo. Los variables se controlan con planificación, por ejemplo comprando con lista. Los discrecionales se controlan con decisiones conscientes. Un ejemplo con números: si ganas mil, tus fijos suman cuatrocientos, tus variables doscientos cincuenta y tus discrecionales trescientos, entonces te quedan cincuenta. Con esta foto ya sabes dónde puedes actuar, en lugar de sentir que el dinero simplemente desaparece.",
+   "board": "<div class='coins'><span>Fijos: 400</span><span>Variables: 250</span><span>Discrecionales: 300</span></div><div class='big'>Te quedan 50</div>"
+  },
+  {
+   "title": "Subir ingresos o bajar gastos",
+   "say": "Hablemos ahora de la estrategia. ¿Conviene más subir ingresos o bajar gastos? Las dos sirven, pero tienen límites distintos. Los gastos solo pueden bajar hasta cero, y mucho antes de llegar a cero empiezas a sacrificar salud, tiempo o relaciones. Los ingresos, en cambio, no tienen un techo natural. Esto no significa que debas ignorar tus gastos. Significa que el orden inteligente es primero eliminar las fugas obvias, que es rápido y gratis, y después enfocar tu energía en aumentar ingresos, por ejemplo mejorando tus habilidades, negociando tu sueldo, ofreciendo servicios o, más adelante en este curso, creando productos digitales. Cuidado con un error típico: la persona que recorta tanto que se agota, abandona el plan a las tres semanas y vuelve a gastar más que antes. Un plan sostenible es mejor que un plan perfecto. Un buen objetivo es reducir un diez por ciento de gastos que no te duelan y, en paralelo, trabajar en una mejora de ingresos de medio y largo plazo.",
+   "board": "<div class='bars'><div style='width:100%;background:#f2c14e'>Gastos: límite en cero · Ingresos: sin techo</div></div><div class='big'>Primero fugas, luego ingresos</div>"
+  },
+  {
+   "title": "Tu dinero en horas de vida",
+   "say": "Un concepto que cambia la forma de decidir es el costo en tiempo de vida. Todo lo que compras lo pagas con horas de tu trabajo. Si ganas cinco dólares por hora después de impuestos, un objeto de cincuenta dólares te costó diez horas de tu vida. Entonces la pregunta ya no es si puedes pagarlo, sino si vale diez horas de tu trabajo. Muchas compras impulsivas no sobreviven a esta pregunta. Relacionado con esto está el costo de oportunidad: cada dólar que gastas es un dólar que ya no puedes ahorrar ni invertir. Más adelante veremos el interés compuesto y entenderás que un dinero ahorrado hoy puede convertirse en mucho más en el futuro. No se trata de vivir sin disfrutar. Se trata de gastar con intención, en lo que de verdad te da valor, y de evitar los gastos que no te aportan nada. Una buena regla personal es esperar veinticuatro horas antes de cualquier compra no planificada. Si al día siguiente todavía la quieres y entra en tu presupuesto, adelante.",
+   "board": "<div class='big'>Precio = horas de tu vida</div><div class='coins'><span>$50 ÷ $5 por hora</span><span>= 10 horas</span></div>"
+  },
+  {
+   "title": "Fugas invisibles",
+   "say": "Ahora hablemos de las fugas invisibles. Son gastos pequeños y repetidos que, sumados, pesan más de lo que imaginas. Las suscripciones que ya no usas, como plataformas de video, aplicaciones y membresías, que se renuevan solas cada mes. Las comisiones bancarias por retirar dinero o por mantener cuentas, que parecen minúsculas pero se acumulan. Los intereses por pagar tarde o por pagar solo el mínimo de una tarjeta. Las compras por comodidad, como pedir comida a domicilio con recargos o comprar en la tienda más cercana en lugar de planificar. Un ejemplo: tres suscripciones de ocho dólares son veinticuatro dólares al mes, casi trescientos al año, por servicios que quizá apenas usas. El ejercicio es revisar tus últimos tres meses de movimientos bancarios y marcar todo lo que se repite. Seguramente encontrarás dinero que sale sin que lo hayas decidido de verdad. Cancelar esas fugas es la forma más rápida de aumentar tu ahorro sin cambiar tu estilo de vida.",
+   "board": "<div class='big'>Fugas invisibles</div><div class='coins'><span>Suscripciones</span><span>Comisiones</span><span>Intereses</span><span>Comodidad</span></div>"
+  },
+  {
+   "title": "La regla 50/30/20",
+   "say": "Con todo esto, necesitamos una forma sencilla de repartir el dinero. Una guía muy conocida es la regla cincuenta, treinta, veinte. Cincuenta por ciento de tu ingreso neto para necesidades: vivienda, comida, transporte, servicios y pagos mínimos de deudas. Treinta por ciento para deseos: ocio, salidas, compras personales. Y veinte por ciento para ahorro, inversión y pago adicional de deudas. Si ganas mil, son quinientos, trescientos y doscientos. Recuerda que es una guía, no una ley. Si vives en un lugar donde la vivienda consume mucho, quizá tus necesidades lleguen a sesenta por ciento, y entonces ajustas con cincuenta, treinta, veinte hacia sesenta, veinticinco, quince. Si tus ingresos son muy bajos, quizá empieces con un cinco o un diez por ciento de ahorro. Lo importante no es el porcentaje exacto, sino el hábito y la dirección: con el tiempo, a medida que tus ingresos crezcan, la parte de ahorro debe crecer, no tus gastos.",
+   "board": "<div class='bars'><div style='width:50%;background:#f2c14e'>50% Necesidades</div><div style='width:30%;background:#8fd0b6'>30% Deseos</div><div style='width:20%;background:#f4f1e6'>20% Ahorro</div></div>"
+  },
+  {
+   "title": "Págate a ti primero",
+   "say": "Llegamos al principio más importante de la clase: págate a ti primero. La mayoría de la gente hace lo contrario: cobra, paga cuentas, gasta, y ahorra lo que sobre. El problema es que casi nunca sobra, porque el gasto se expande hasta ocupar todo el dinero disponible. El principio de pagarte primero invierte el orden: apenas recibes tu ingreso, transfieres el porcentaje de ahorro a una cuenta separada, y recién después administras el resto. Lo que queda es tu dinero para gastar, y ya no tienes que usar fuerza de voluntad cada día. Lo ideal es automatizarlo: una transferencia programada para el mismo día en que cobras. Si puedes, mantén ese ahorro en una cuenta distinta a la que usas para el día a día, así no lo ves ni lo tocas por impulso. Piensa en el ahorro como una cuenta más que debes pagar, y la acreedora eres tú. Este simple cambio de orden produce más resultados que cualquier truco complicado.",
+   "board": "<div class='big'>Págate a ti primero</div><div class='coins'><span>1. Cobras</span><span>2. Ahorras</span><span>3. Gastas el resto</span></div>"
+  },
+  {
+   "title": "Errores comunes",
+   "say": "Veamos los errores más comunes en esta etapa, para que los evites. Primero, no registrar nada: si no mides, no puedes mejorar, y por eso el primer paso es anotar tus gastos durante un mes. Segundo, mezclar todo en una sola cuenta, lo que dificulta saber cuánto es ahorro y cuánto es gasto. Tercero, ahorrar solo lo que sobra, como ya vimos. Cuarto, ahorrar sin un objetivo claro: si no sabes para qué ahorras, será muy fácil gastar ese dinero. Quinto, compararte con otros: cada persona tiene ingresos, obligaciones y metas distintas, y gastar para aparentar es una de las formas más caras de perder dinero. Sexto, pretender una perfección inmediata: lo normal es que el primer mes tu presupuesto falle en varias cosas. Ajustas y sigues. Y séptimo, olvidar los gastos anuales, como seguros, impuestos o regalos, que no aparecen cada mes pero sí llegan; conviene dividirlos entre doce y apartar esa fracción mensualmente.",
+   "board": "<div class='big'>Errores comunes</div><div class='coins'><span>No medir</span><span>Una sola cuenta</span><span>Sin objetivo</span><span>Comparar</span></div>"
+  },
+  {
+   "title": "Resumen y ejercicio",
+   "say": "Para cerrar, hagamos un resumen y un ejercicio. Resumen: tu dinero es un flujo; ingresos menos gastos es igual a ahorro; hay ingresos activos, de negocio y de capital; los gastos se dividen en fijos, variables y discrecionales; cada compra cuesta horas de tu vida; las fugas invisibles se detectan revisando movimientos; la regla cincuenta, treinta, veinte es una guía flexible; y el ahorro se aparta primero. Ahora el ejercicio de esta semana. Uno: anota tus ingresos mensuales netos. Dos: lista tus gastos de los últimos tres meses y clasifícalos en fijos, variables y discrecionales. Tres: marca las fugas invisibles y cancela al menos una. Cuatro: define un porcentaje de ahorro realista y programa la transferencia automática el día que cobras. Cinco: anota para qué estás ahorrando. En la próxima clase profundizaremos en ingresos, gastos y flujo de caja con ejemplos más detallados. Ahora responde el examen. Mucho éxito.",
+   "board": "<div class='big'>Tu ejercicio</div><div class='coins'><span>1. Ingresos</span><span>2. Clasifica gastos</span><span>3. Cancela una fuga</span><span>4. Automatiza ahorro</span></div>"
+  }
+ ],
+ "questions": [
+  {
+   "id": "1",
+   "q": "¿Qué representa ingresos menos gastos?",
+   "options": [
+    "Tu ahorro",
+    "Tus impuestos",
+    "Tu deuda total"
+   ],
+   "answer": "Tu ahorro",
+   "explanation": "Es el resultado del flujo mensual; si es positivo, es ahorro."
+  },
+  {
+   "id": "2",
+   "q": "Si gastas más de lo que ganas, ¿cómo se cubre la diferencia?",
+   "options": [
+    "Con deuda o reservas previas",
+    "Se cubre sola",
+    "Con los impuestos"
+   ],
+   "answer": "Con deuda o reservas previas",
+   "explanation": "El déficit debe financiarse de alguna parte."
+  },
+  {
+   "id": "3",
+   "q": "Una persona que gana 3000 y gasta 3500 está:",
+   "options": [
+    "Peor que quien gana 1000 y gasta 800",
+    "Mejor que quien gana 1000 y gasta 800",
+    "Igual de bien"
+   ],
+   "answer": "Peor que quien gana 1000 y gasta 800",
+   "explanation": "Lo que importa es la distancia entre ingresos y gastos, no el tamaño del sueldo."
+  },
+  {
+   "id": "4",
+   "q": "¿Qué tipo de ingreso depende directamente de tus horas de trabajo?",
+   "options": [
+    "Activo",
+    "De capital",
+    "Ninguno"
+   ],
+   "answer": "Activo",
+   "explanation": "El ingreso activo se recibe a cambio de tu tiempo."
+  },
+  {
+   "id": "5",
+   "q": "Si tus ingresos son variables, ¿con qué mes conviene armar el presupuesto?",
+   "options": [
+    "Con el mes más bajo típico",
+    "Con el mejor mes",
+    "Con el promedio de todos los meses sin reservas"
+   ],
+   "answer": "Con el mes más bajo típico",
+   "explanation": "Así evitas gastar de más; los meses buenos van a reservas."
+  },
+  {
+   "id": "6",
+   "q": "La cuota de un préstamo que se repite igual cada mes es un gasto:",
+   "options": [
+    "Fijo",
+    "Variable",
+    "Discrecional"
+   ],
+   "answer": "Fijo",
+   "explanation": "Se repite con el mismo monto cada periodo."
+  },
+  {
+   "id": "7",
+   "q": "¿Por qué subir ingresos tiene más potencial que solo recortar gastos?",
+   "options": [
+    "Los gastos no bajan de cero y los ingresos no tienen techo",
+    "Los ingresos no pagan impuestos",
+    "Los gastos no se pueden reducir"
+   ],
+   "answer": "Los gastos no bajan de cero y los ingresos no tienen techo",
+   "explanation": "El recorte tiene un límite natural; los ingresos pueden crecer."
+  },
+  {
+   "id": "8",
+   "q": "Si ganas 5 dólares por hora, un objeto de 50 dólares te cuesta:",
+   "options": [
+    "10 horas de trabajo",
+    "5 horas de trabajo",
+    "50 horas de trabajo"
+   ],
+   "answer": "10 horas de trabajo",
+   "explanation": "50 dividido entre 5 son 10 horas."
+  },
+  {
+   "id": "9",
+   "q": "¿Qué es una fuga invisible?",
+   "options": [
+    "Un gasto pequeño y repetido que casi no notas",
+    "Un gasto único muy grande",
+    "Un ingreso extra"
+   ],
+   "answer": "Un gasto pequeño y repetido que casi no notas",
+   "explanation": "Suscripciones, comisiones e intereses son ejemplos típicos."
+  },
+  {
+   "id": "10",
+   "q": "En la regla 50/30/20, ¿qué porcentaje va a ahorro e inversión?",
+   "options": [
+    "20%",
+    "30%",
+    "50%"
+   ],
+   "answer": "20%",
+   "explanation": "50% necesidades, 30% deseos y 20% ahorro."
+  },
+  {
+   "id": "11",
+   "q": "¿Qué significa pagarte a ti primero?",
+   "options": [
+    "Apartar el ahorro apenas cobras",
+    "Ahorrar lo que sobre a fin de mes",
+    "Gastar primero en lo que quieres"
+   ],
+   "answer": "Apartar el ahorro apenas cobras",
+   "explanation": "Se invierte el orden: primero ahorro, luego gasto."
+  },
+  {
+   "id": "12",
+   "q": "¿Cómo conviene manejar un gasto anual como un seguro?",
+   "options": [
+    "Dividirlo entre 12 y apartar esa fracción cada mes",
+    "Olvidarlo hasta que llegue",
+    "Pagarlo con tarjeta de crédito"
+   ],
+   "answer": "Dividirlo entre 12 y apartar esa fracción cada mes",
+   "explanation": "Así no te sorprende cuando llega."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{% extends "base.html" %}{% block title %}Panel de administración{% endblock %}
+{% block body %}
+<h1>Panel de administración</h1>
+<p class="note">Vista restringida. Como administrador tienes acceso a todas las clases y a este panel de gestión de usuarios, comisiones y certificados.</p>
+
+<div class="card"><b>Resumen</b>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin-top:.8rem">
+<div><div class="note">Usuarios</div><div style="font-size:1.6rem;font-weight:700">{{ stats.users }}</div></div>
+<div><div class="note">Suscripciones activas</div><div style="font-size:1.6rem;font-weight:700">{{ stats.active }}</div></div>
+<div><div class="note">Alumni</div><div style="font-size:1.6rem;font-weight:700">{{ stats.alumni }}</div></div>
+<div><div class="note">Graduados</div><div style="font-size:1.6rem;font-weight:700">{{ stats.graduated }}</div></div>
+<div><div class="note">Comisión pendiente</div><div style="font-size:1.6rem;font-weight:700">{{ '%.2f'|format(stats.pend / 100) }}</div></div>
+<div><div class="note">Comisión pagada</div><div style="font-size:1.6rem;font-weight:700">{{ '%.2f'|format(stats.paid / 100) }}</div></div>
+</div></div>
+
+<div class="card"><b>Accesos rápidos</b>
+<p style="margin:.4rem 0"><a class="btn ghost" href="/curso">Ver curso (modo revisión)</a>
+<a class="btn ghost" href="/referidos">Ver panel de referidos</a>
+<a class="btn ghost" href="/certificado/final">Certificado final (demo)</a></p></div>
+
+{# --- comisiones --- #}
+<div class="card" id="comisiones"><b>Comisiones</b>
+<div style="overflow-x:auto"><table class="tbl">
+<thead><tr><th>ID</th><th>Referidor</th><th>Referido</th><th>Monto</th><th>Estado</th><th>Fecha</th><th>Acción</th></tr></thead>
+<tbody>
+{% for cm in comms %}
+<tr>
+<td>{{ cm.id }}</td>
+<td>{{ cm.ref_name or '—' }}</td>
+<td>{{ cm.referred_name or '—' }}</td>
+<td>{{ '%.2f'|format(cm.amount / 100) }} {{ cm.currency }}</td>
+<td><span class="tag {{ cm.status }}">{{ cm.status }}</span></td>
+<td>{{ cm.created[:10] }}</td>
+<td>{% if cm.status == 'pendiente' %}
+<form method="post" action="/admin/comision/{{ cm.id }}/pagar" style="display:inline">
+<button class="btn ghost" type="submit" onclick="return confirm('¿Marcar esta comisión como pagada?')">Marcar pagada</button></form>
+{% else %}—{% endif %}</td>
+</tr>
+{% else %}<tr><td colspan="7" class="note">Sin comisiones registradas.</td></tr>{% endfor %}
+</tbody></table></div></div>
+
+{# --- certificados --- #}
+<div class="card"><b>Certificados emitidos</b>
+<div style="overflow-x:auto"><table class="tbl">
+<thead><tr><th>Código</th><th>Estudiante</th><th>Alcance</th><th>Fecha</th><th>Ver</th></tr></thead>
+<tbody>
+{% for ce in certs %}
+<tr><td><b>{{ ce.code }}</b></td><td>{{ ce.user_name or '—' }}</td>
+<td>{{ 'Curso completo' if ce.scope == 'final' else 'Módulo ' ~ ce.scope }}</td>
+<td>{{ ce.issued[:10] }}</td><td><a href="/verificar/{{ ce.code }}">verificar</a></td></tr>
+{% else %}<tr><td colspan="5" class="note">Sin certificados emitidos.</td></tr>{% endfor %}
+</tbody></table></div></div>
+
+{# --- usuarios --- #}
+<div class="card"><b>Usuarios</b>
+<div style="overflow-x:auto"><table class="tbl">
+<thead><tr><th>ID</th><th>Nombre</th><th>Correo</th><th>País</th><th>Suscripción</th><th>Alumni hasta</th><th>Graduado</th><th>Ventana</th><th>Código</th><th>Referido por</th></tr></thead>
+<tbody>
+{% for us in users %}
+<tr>
+<td>{{ us.id }}</td>
+<td>{{ us.name }}</td>
+<td>{{ us.email }}</td>
+<td>{{ us.country or '—' }}</td>
+<td>{{ us.sub_status }}</td>
+<td>{{ us.alumni_until[:10] if us.alumni_until else '—' }}</td>
+<td>{{ us.course_completed_at[:10] if us.course_completed_at else '—' }}</td>
+<td>{{ us.ref_window_until[:10] if us.ref_window_until else '—' }}</td>
+<td>{{ us.ref_code or '—' }}</td>
+<td>{{ us.referred_by or '—' }}</td>
+</tr>
+{% else %}<tr><td colspan="10" class="note">Sin usuarios.</td></tr>{% endfor %}
+</tbody></table></div></div>
+
+<style>
+.tbl{width:100%;border-collapse:collapse;font-size:.9rem}
+.tbl th,.tbl td{padding:.5rem .6rem;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.tbl th{color:var(--mute);font-weight:600;font-size:.82rem;text-transform:uppercase;letter-spacing:.04em}
+.tbl tbody tr:hover{background:var(--bg)}
+.tag{display:inline-block;padding:.15rem .55rem;border-radius:999px;font-size:.78rem;font-weight:600;text-transform:capitalize}
+.tag.pendiente{background:color-mix(in srgb,var(--acc) 18%,transparent);color:var(--acc)}
+.tag.pagada{background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
+.tag.reversada{background:color-mix(in srgb,var(--bad) 18%,transparent);color:var(--bad)}
+</style>
+{% endblock %}
